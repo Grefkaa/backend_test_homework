@@ -13,3 +13,5 @@ build/
 # Не игнорировать important.txt (исключение)
 !important.txt
 !test.txt
+
+*.doc
